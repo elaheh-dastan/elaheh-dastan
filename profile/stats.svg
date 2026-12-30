@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Elaheh Dastan&#39;s GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 200, Total Commits  (last year) : 1223, Total PRs: 70, Total Issues: 1, Contributed to (last year): 44</desc>
+        <desc id="descId">Total Stars Earned: 200, Total Commits  (last year) : 1248, Total PRs: 91, Total Issues: 1, Contributed to (last year): 63</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 77.9144165392932;
+        stroke-dashoffset: 71.80642117880384;
       }
     }
   
@@ -199,7 +199,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs"
-      >70</text>
+      >91</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
@@ -229,7 +229,7 @@
         x="224.01"
         y="12.5"
         data-testid="contribs"
-      >44</text>
+      >63</text>
     </g>
   </g>
     </svg>
